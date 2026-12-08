@@ -1,7 +1,7 @@
 {
   "name": "dsh-client-ui-skin-runlang",
   "description": "Runlang: courtyard-video skin for the DSH Web UI - smoked glass, wallpaper library (uploads, GLSL, Wallpaper Engine), music player, nine-effect reasoning rail with the full tier list, twelve companions including Baili, and an uploadable opening animation.",
-  "version": "1.9.1",
+  "version": "1.8.11",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -71,10 +71,7 @@
     "LICENSE",
     "README.md",
     "!assets/qinglan-loop.mp4",
-    "!docs/demo.gif",
-    "!docs/demo-rail-pets.gif",
-    "!docs/screenshot-full.png",
-    "!docs/shot-rail.png",
-    "!docs/shot-pets.png"
+    "!docs/demo.gif"
   ]
 }
+
