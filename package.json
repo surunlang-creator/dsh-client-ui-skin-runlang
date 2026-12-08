@@ -1,7 +1,7 @@
 {
   "name": "dsh-client-ui-skin-runlang",
-  "description": "Runlang: courtyard-video skin for the DSH Web UI - smoked glass, wallpaper library (uploads, GLSL, Wallpaper Engine), music player, nine-effect reasoning rail with the full tier list, twelve companions including Baili, and an uploadable opening animation.",
-  "version": "1.8.20",
+  "description": "Runlang (润岚) — courtyard-video skin for the DeepSeek Harness Web UI: a 2.06:1 looping wallpaper, smoked-glass panels with per-surface blur and opacity, a wallpaper library (uploads, GLSL, Wallpaper Engine), a 29-preset Monet colour engine, an 18.5 s WebGL opening film with optional sound and full-screen playback, nine reasoning-rail effects with model-aware tiers, fourteen draggable pets, a music player with right-click delete, a mouse-following glow rim on the composer, and a 30–100% fader for the in-window browser pane.",
+  "version": "1.8.21",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
