@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/hero.jpg" alt="Runlang — 白璃 · TOWARD THE DAWN" width="100%">
+  <img src="docs/hero.gif" alt="Runlang — 白璃 · TOWARD THE DAWN" width="100%">
 </p>
 
 <h1 align="center">Runlang · 润岚</h1>
