@@ -1,6 +1,7 @@
 # Runlang
 
-![Runlang 界面预览](docs/demo.gif)
+![Runlang 界面预览](docs/Deepseek素材.GIF)
+(docs/demo.gif)
 
 *庭院动态壁纸 · 烟熏玻璃面板 · 右上角音乐播放器（静音 / 音量 / 顺序循环随机 / 拖动进度）· 薄荷小猫桌宠 · 壁纸库与角色中枢素材上传。动图是「新会话」界面的真实录屏（左侧会话列表涉及隐私，已裁掉）；完整 UI 大图见 [截图](docs/screenshot.png)。*
 
